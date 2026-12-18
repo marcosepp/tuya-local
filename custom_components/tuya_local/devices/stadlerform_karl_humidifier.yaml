@@ -18,12 +18,19 @@ entities:
         type: integer
       - id: 103
         name: humidity
-        type: integer
-        range:
-          min: 40
-          max: 55
+        type: string
         mapping:
-          - step: 5
+          - dps_val: "CO"
+            value: null
+            hidden: true
+          - dps_val: "40"
+            value: 40
+          - dps_val: "45"
+            value: 45
+          - dps_val: "50"
+            value: 50
+          - dps_val: "55"
+            value: 55
       - id: 102
         type: boolean
         name: mode
@@ -32,6 +39,24 @@ entities:
             value: auto
           - dps_val: false
             value: boost
+  - entity: select
+    name: Hygrostat
+    category: config
+    dps:
+      - id: 103
+        name: option
+        type: string
+        mapping:
+          - dps_val: "40"
+            value: "40%"
+          - dps_val: "45"
+            value: "45%"
+          - dps_val: "50"
+            value: "50%"
+          - dps_val: "55"
+            value: "55%"
+          - dps_val: "CO"
+            value: Continuous
   - entity: binary_sensor
     translation_key: tank_empty
     category: diagnostic
