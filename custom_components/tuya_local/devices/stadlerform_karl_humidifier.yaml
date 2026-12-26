@@ -18,12 +18,34 @@ entities:
         type: integer
       - id: 103
         name: humidity
-        type: integer
-        range:
-          min: 40
-          max: 55
+        type: string
         mapping:
-          - step: 5
+          - dps_val: "CO"
+            value: 100
+          - dps_val: "40"
+            value: 40
+          - dps_val: "45"
+            value: 45
+          - dps_val: "50"
+            value: 50
+          - dps_val: "55"
+            value: 55
+          - dps_val: "CO"
+            value: 60
+          - dps_val: "CO"
+            value: 65
+          - dps_val: "CO"
+            value: 70
+          - dps_val: "CO"
+            value: 75
+          - dps_val: "CO"
+            value: 80
+          - dps_val: "CO"
+            value: 85
+          - dps_val: "CO"
+            value: 90
+          - dps_val: "CO"
+            value: 95
       - id: 102
         type: boolean
         name: mode
